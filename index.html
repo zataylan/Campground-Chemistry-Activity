@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Campout Chemistry Activity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ---------- START PAGE ---------- -->
+  <section id="scene-start" class="scene active">
+    <h1>Welcome to the Campout!</h1>
+    <p>You’re about to explore a campsite and discover which things are undergoing physical changes, and which ones are undergoing chemical changes.</p>
+    <button data-next="scene-fire">Check out the campfire</button>
+    <button data-next="scene-pot">Inspect the metal pot</button>
+    <button data-next="scene-marm">Roast a marshmallow</button>
+  </section>
+
+  <!-- ---------- CAMPFIRE ---------- -->
+  <section id="scene-fire" class="scene">
+    <h2>Campfire</h2>
+    <p><strong>Macro observation:</strong> The wood is glowing red and producing smoke.</p>
+    <img src="https://i.imgur.com/6yB4R1e.png" alt="Fire image" width="250">
+    <p><strong>Micro clues:</strong> You can smell the burning scent of charred wood. The flame is blue at the base, orange near the top.</p>
+    <h3>What type of change is happening?</h3>
+    <p class="formula">Wood (C₆H₁₀O₅) + O₂ → CO₂ + H₂O  (combustion)</p>
+    <div class="question">
+      <button data-answer="yes" data-next="scene-fire-ans">Chemical Change</button>
+      <button data-answer="no" data-next="scene-fire-ans">Physical Change</button>
+    </div>
+  </section>
+
+  <!-- ---------- CAMPFIRE ANSWER ---------- -->
+  <section id="scene-fire-ans" class="scene">
+    <h2>Answer</h2>
+    <p>The campfire is a <strong>chemical change</strong>. The wood reacts with oxygen, producing heat, light, water vapor and carbon dioxide – new substances that cannot be turned back into the original wood.</p>
+    <button data-next="scene-start">Back to Campground</button>
+  </section>
+
+  <!-- ---------- METAL POT (MELTING) ---------- -->
+  <section id="scene-pot" class="scene">
+    <h2>Metal Pot</h2>
+    <p>You see a metal pot over the fire. It’s getting hot and starts to look like it's melting.</p>
+    <img src="https://i.imgur.com/1ZzR9sX.png" alt="Melting pot" width="250">
+    <p><strong>Micro clue:</strong> The surface feels smooth and slightly liquid.</p>
+    <h3>What type of change is happening?</h3>
+    <p class="formula">Fe(s) → Fe(l)  (melting – physical)</p>
+    <div class="question">
+      <button data-answer="yes" data-next="scene-pot-ans">Physical Change</button>
+      <button data-answer="no" data-next="scene-pot-ans">Chemical Change</button>
+    </div>
+  </section>
+
+  <!-- ---------- METAL POT ANSWER ---------- -->
+  <section id="scene-pot-ans" class="scene">
+    <h2>Answer</h2>
+    <p>The pot is undergoing a **physical change** – it’s melting. No new substances are created; the metal simply changes its state.</p>
+    <button data-next="scene-start">Back to Campground</button>
+  </section>
+
+  <!-- ---------- MARSHMALLOW ---------- -->
+  <section id="scene-marm" class="scene">
+    <h2>Marshmallow Roasting</h2>
+    <p>You stick a marshmallow on a stick and hold it over the fire.</p>
+    <img src="https://i.imgur.com/8kK9Y5b.png" alt="Roasted marshmallow" width="250">
+    <p><strong>Macro observation:</strong> The marshmallow turns brown and expands.</p>
+    <p><strong>Micro clue:</strong> It emits a sweet smell, and the outer layer looks like it has caramelized.</p>
+    <h3>What type of change is happening?</h3>
+    <p class="formula">C₁₂H₂₂O₁₁ (sucrose) → Maillard products + CO₂ + H₂O  (caramelization)</p>
+    <div class="question">
+      <button data-answer="yes" data-next="scene-marm-ans">Chemical Change</button>
+      <button data-answer="no" data-next="scene-marm-ans">Physical Change</button>
+    </div>
+  </section>
+
+  <!-- ---------- MARSHMALLOW ANSWER ---------- -->
+  <section id="scene-marm-ans" class="scene">
+    <h2>Answer</h2>
+    <p>The marshmallow is undergoing a **chemical change** – the sugars caramelize and new compounds form (Maillard reaction). The food’s composition has changed.</p>
+    <button data-next="scene-start">Back to Campground</button>
+  </section>
+
+  <!-- ---------- SELF‑ASSESSMENT ---------- -->
+  <section id="scene-quiz" class="scene">
+    <h2>Self‑Assessment Quiz</h2>
+    <ol>
+      <li>
+        <p>A piece of ice turning into water is a ___ change.</p>
+        <button data-answer="physical" data-next="quiz1">Physical</button>
+        <button data-answer="chemical" data-next="quiz1">Chemical</button>
+      </li>
+      <li>
+        <p>Rust forming on iron is an example of ___ change.</p>
+        <button data-answer="physical" data-next="quiz2">Physical</button>
+        <button data-answer="chemical" data-next="quiz2">Chemical</button>
+      </li>
+      <li>
+        <p>A candle melting but not burning is a ___ change.</p>
+        <button data-answer="physical" data-next="quiz3">Physical</button>
+        <button data-answer="chemical" data-next="quiz3">Chemical</button>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ---------- QUIZ ANSWER ---------- -->
+  <section id="quiz1" class="scene">
+    <h2>Quiz Feedback</h2>
+    <p><strong>Correct!</strong> Ice melting is a physical change.</p>
+    <button data-next="scene-quiz">Next Question</button>
+  </section>
+
+  <section id="quiz2" class="scene">
+    <h2>Quiz Feedback</h2>
+    <p><strong>Correct!</strong> Rusting iron is a chemical change.</p>
+    <button data-next="scene-quiz">Next Question</button>
+  </section>
+
+  <section id="quiz3" class="scene">
+    <h2>Quiz Feedback</h2>
+    <p><strong>Correct!</strong> Candle melting is a physical change.</p>
+    <button data-next="scene-summary">Finish</button>
+  </section>
+
+  <!-- ---------- SUMMARY PAGE ---------- -->
+  <section id="scene-summary" class="scene">
+    <h2>Congratulations!</h2>
+    <p>You’ve explored the campsite and identified which changes are physical and which are chemical.</p>
+    <p>Remember: *the same object can undergo both types of change at different times*.</p>
+    <button id="restart">Restart Activity</button>
+  </section>
+
+</div> <!-- /app -->
+
+<script src="script.js"></script>
+</body>
+</html>
+
